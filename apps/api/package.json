@@ -1,0 +1,1 @@
+{"name":"@twiggy/api","private":true,"type":"module","dependencies":{"express":"^5","ai":"^6","@ai-sdk/google":"^3","@ai-sdk/openai":"^3.0.151","@twiggy/agent":"*","@modelcontextprotocol/sdk":"^1.26","bcryptjs":"^3","jsonwebtoken":"^9","@twiggy/database":"*","@twiggy/shared":"*"},"devDependencies":{"@types/express":"^5","@types/jsonwebtoken":"^9"}}

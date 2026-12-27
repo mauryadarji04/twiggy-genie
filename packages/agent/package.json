@@ -1,0 +1,1 @@
+{"name":"@twiggy/agent","private":true,"type":"module","exports":"./src/index.ts","dependencies":{"ai":"^6"}}
